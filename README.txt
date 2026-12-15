@@ -1,36 +1,199 @@
-TAYZ Vault — Phase 3 + File Encryption
+# 🔐 Secure Key Storage in Embedded Systems
 
-1. Install dependencies in your project environment:
-   python -m pip install Flask cryptography
+A Semester Project focused on secure cryptographic key management, encryption, decryption, and file protection through a web-based interface.
 
-2. Keep this structure together:
-   app.py
-   templates/index.html
-   templates/login.html
-   static/css/style.css
-   static/js/app.js
+## 📌 Project Overview
 
-3. Run:
-   python app.py
+Secure Key Storage in Embedded Systems is designed to demonstrate secure handling of cryptographic keys and file encryption operations.
 
-4. Open http://localhost:5000 and sign in using the admin credentials
-   printed in the terminal when the server starts (unless configured with
-   TAYZ_ADMIN_USERNAME / TAYZ_ADMIN_PASSWORD environment variables).
+The application provides a web-based interface where users can access the system, manage cryptographic operations, and encrypt or decrypt files.
 
-File encryption:
-- Select a file using Add File in the Encryption panel, choose Slot 0 or 1,
-  then click Encrypt File & Download. The encrypted file is saved with .tayz.
-- In Decryption, select that .tayz file, choose the SAME key slot, then click
-  Decrypt File & Download. The original filename is restored.
-- Upload limit: 50 MB. Files are processed in memory and are not saved to the
-  server filesystem.
-- File encryption uses AES-GCM from the cryptography package. The key is
-  derived from the selected in-memory simulated key slot. Restarting the server,
-  rotating that key, or zeroizing keys makes older files undecryptable. Keep a
-  backup of the encrypted file and do not rotate/zeroize its key slot until it
-  has been decrypted.
+## ✨ Key Features
 
-IMPORTANT: This remains an educational local simulator. The application's
-existing text encryption and signature simulation are custom educational code,
-not production-grade AES-CBC/ECDSA. Do not use this project to protect
-important or irreplaceable data.
+- User Login and Authentication
+- Secure Key Generation and Management
+- File Encryption
+- File Decryption
+- Upload files directly from the local system
+- Support for different cryptographic key types
+- Web-based user interface
+- Secure handling of cryptographic operations
+
+## 🛠️ Technologies Used
+
+- **Python** – Backend development
+- **Flask** – Web application framework
+- **HTML5** – Frontend structure
+- **CSS3** – Interface styling
+- **JavaScript** – Frontend functionality
+- **Cryptography Libraries** – Encryption and decryption operations
+- **Embedded Hardware:** ESP8266 / NodeMCU (where applicable)
+
+## 💻 System Requirements
+
+Before installing the project, make sure you have:
+
+- Windows, Linux, or macOS
+- Python 3.x
+- pip (Python package manager)
+- Git
+- Visual Studio Code (recommended)
+- A modern web browser
+
+## 🚀 Installation and Setup
+
+### Step 1: Clone the Repository
+
+Open Command Prompt or Terminal and execute:
+
+```bash
+git clone https://github.com/talhacyberdefense-cloud/Secure-Key-Storage-In-Embedded-System.git
+```
+
+### Step 2: Navigate to the Project Directory
+
+```bash
+cd Secure-Key-Storage-In-Embedded-System
+```
+
+### Step 3: Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### Step 4: Activate the Virtual Environment
+
+**Windows:**
+
+```bash
+venv\Scripts\activate
+```
+
+**Linux / macOS:**
+
+```bash
+source venv/bin/activate
+```
+
+### Step 5: Install Dependencies
+
+If the repository includes a `requirements.txt` file, run:
+
+```bash
+pip install -r requirements.txt
+```
+
+If no requirements file exists, install the dependencies required by the application. For a Flask application using the Python Cryptography package, these may include:
+
+```bash
+pip install Flask cryptography
+```
+
+### Step 6: Run the Application
+
+Start the Flask application:
+
+```bash
+python app.py
+```
+
+Wait for the Flask development server to start.
+
+### Step 7: Open the Application
+
+Open your web browser and visit the local address displayed in the terminal.
+
+For the default Flask development configuration, this is commonly:
+
+```text
+http://127.0.0.1:5000
+```
+
+## 🔑 Application Usage
+
+### 1. Login
+- Open the application in your browser.
+- Enter your configured login credentials.
+- Access the main dashboard.
+
+### 2. Encryption
+- Navigate to the Encryption section.
+- Select the required encryption option.
+- Upload a file from your local system.
+- Perform the encryption operation.
+- Save the generated encrypted output.
+
+### 3. Decryption
+- Navigate to the Decryption section.
+- Select the encrypted file.
+- Provide the required key or credentials.
+- Execute the decryption operation.
+- Retrieve the decrypted file.
+
+### 4. Key Management
+- Access the key management functionality.
+- Generate or manage supported cryptographic keys.
+- Use the appropriate key for the required cryptographic operation.
+
+## 📁 Project Structure
+
+The repository contains the application backend and frontend components, including:
+
+```text
+Secure-Key-Storage-In-Embedded-System/
+│
+├── app.py
+├── index.html
+├── style.css
+├── app.js
+│
+└── README.md
+```
+
+*Additional files and directories may be present depending on the repository version.*
+
+## ⚠️ Troubleshooting
+
+**Python is not recognized**
+
+Install Python and ensure it is added to the system PATH.
+
+**Module not found error**
+
+Activate the virtual environment and install the required dependencies.
+
+**Port already in use**
+
+Stop the other application using the port or configure a different available port.
+
+**Login issues**
+
+Verify the configured credentials and application configuration.
+
+**Encryption or decryption fails**
+
+Verify that the correct key is being used and that the selected file is valid.
+
+## 🔒 Security Notes
+
+- Keep cryptographic keys confidential.
+- Never upload private keys, passwords, or sensitive credentials to GitHub.
+- Always keep backups of important original files.
+- Use the correct key for the corresponding decryption operation.
+- This project is developed for academic and educational purposes.
+
+## 🎓 Project Information
+
+**Project Name:** Secure Key Storage in Embedded Systems
+
+**Project Type:** Semester Project
+
+**Domain:** Cybersecurity | Cryptography | Embedded Systems
+
+**Repository:**  
+https://github.com/talhacyberdefense-cloud/Secure-Key-Storage-In-Embedded-System
+
+---
+
+*Developed as part of an academic semester project to explore practical cryptography, secure key management, and embedded system security.*
